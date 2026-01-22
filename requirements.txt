@@ -1,0 +1,5 @@
+flask
+langgraph
+langchain
+langchain-community
+playwright

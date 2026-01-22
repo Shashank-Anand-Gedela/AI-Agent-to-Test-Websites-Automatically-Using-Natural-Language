@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Web Pilot | Command Center</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Drawer Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- History Drawer -->
+    <div class="history-drawer" id="history-drawer">
+        <div class="drawer-header">
+            <h2 style="margin:0; font-size:1.2rem;">Execution History</h2>
+            <button class="close-btn" id="close-drawer">×</button>
+        </div>
+        <div id="history-container" class="history-list">
+            <!-- Items -->
+        </div>
+    </div>
+
+    <div class="container">
+
+        <header>
+            <h1>⚡ AI Web Pilot <span
+                    style="font-size:0.8rem; color:var(--text-muted); font-weight:400; margin-left:10px;">PRO</span>
+            </h1>
+
+            <div class="nav-controls">
+                <button class="icon-btn" id="history-toggle-btn">📂 History</button>
+            </div>
+        </header>
+
+        <!-- Command Input -->
+        <div class="input-area">
+            <input type="text" id="instruction-input"
+                placeholder="Enter objective (e.g. 'Go to github.com and verify title')">
+            <button class="run-btn" id="run-btn">Execute Plan</button>
+        </div>
+
+        <!-- Main Dashboard -->
+        <div class="dashboard">
+
+            <!-- Left: Timeline -->
+            <div class="panel">
+                <div class="panel-header">
+                    <div class="panel-title">Live Execution</div>
+                    <div style="font-size:0.75rem; color:var(--text-muted);">STATUS: ACTIVE</div>
+                </div>
+                <div id="steps-container" class="steps-container">
+                    <div style="text-align:center; color: var(--text-muted); margin-top:2rem;">
+                        Waiting for command...
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Visual Feed -->
+            <div class="panel">
+                <div class="panel-header">
+                    <div class="panel-title">Visual Feed</div>
+                    <div class="counter" id="img-counter" style="font-size:0.9rem; font-weight:600;"></div>
+                </div>
+
+                <div class="carousel-container">
+                    <img id="carousel-img" alt="Agent View" style="display:none;">
+                    <div id="placeholder-text" style="color:var(--text-muted);">No signal</div>
+
+                    <div class="carousel-nav" id="carousel-controls" style="display:none;">
+                        <button class="nav-btn" id="prev-btn">←</button>
+                        <button class="nav-btn" id="next-btn">→</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
